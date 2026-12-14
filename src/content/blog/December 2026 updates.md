@@ -2,7 +2,7 @@
 title: "December 2026 Updates"
 summary: Another month or so passed with me not posting here! I have some time, so I'm sharing some stuff on mind about my website, kendo, an anime coming out soon, and GTA 6 lol
 pubDate: 2026-12-14T02:13:06+00:00
-updatedDate: 2026-12-14T03:04:57+00:00
+updatedDate: 2026-12-14T06:58:49+00:00
 tags: 
 - writing
 - thoughts
