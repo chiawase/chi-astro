@@ -4118,5 +4118,35 @@
     "etag": "453656ba20916cce4d0cf268e5730dfc",
     "sha1": "ab6d8de3c79e3bbdf4c3585fcac2f42a354c4c6c",
     "uploadedAt": "2026-11-05T17:19:18.506Z"
+  },
+  "uploads/2026/gta6-chapter4-luciajason.jpg": {
+    "localRelPath": "uploads/2026/gta6-chapter4-luciajason.jpg",
+    "publicId": "chisenires.design/uploads/2026/gta6-chapter4-luciajason",
+    "resourceType": "image",
+    "secureUrl": "https://res.cloudinary.com/chi-personal-website/image/upload/v1797230855/chisenires.design/uploads/2026/gta6-chapter4-luciajason.jpg",
+    "bytes": 517193,
+    "etag": "b41aaa6c7d7bb1f491b0243d9b6a21c3",
+    "sha1": "767fd77dd0d31a05365807485f94c35e8acf00d3",
+    "uploadedAt": "2026-12-14T06:47:36.516Z"
+  },
+  "uploads/2026/kendostar-10-year-anniversary-series-vanguard-solitaire-design.jpg": {
+    "localRelPath": "uploads/2026/kendostar-10-year-anniversary-series-vanguard-solitaire-design.jpg",
+    "publicId": "chisenires.design/uploads/2026/kendostar-10-year-anniversary-series-vanguard-solitaire-design",
+    "resourceType": "image",
+    "secureUrl": "https://res.cloudinary.com/chi-personal-website/image/upload/v1797230857/chisenires.design/uploads/2026/kendostar-10-year-anniversary-series-vanguard-solitaire-design.jpg",
+    "bytes": 330312,
+    "etag": "7649ae2f4b4761f4ba5cc8aa4b014be1",
+    "sha1": "94f59483bc57a761db8b81b6d005391dce38bdc7",
+    "uploadedAt": "2026-12-14T06:47:38.485Z"
+  },
+  "uploads/anime/girlmeetsrock-anime-poster-english.jpg": {
+    "localRelPath": "uploads/anime/girlmeetsrock-anime-poster-english.jpg",
+    "publicId": "chisenires.design/uploads/anime/girlmeetsrock-anime-poster-english",
+    "resourceType": "image",
+    "secureUrl": "https://res.cloudinary.com/chi-personal-website/image/upload/v1797230867/chisenires.design/uploads/anime/girlmeetsrock-anime-poster-english.jpg",
+    "bytes": 248802,
+    "etag": "9d0fd1b275a151e0e12f66c7ae8c978c",
+    "sha1": "21cdbe5851665a397875f50302e2b033509014ef",
+    "uploadedAt": "2026-12-14T06:47:47.614Z"
   }
 }
